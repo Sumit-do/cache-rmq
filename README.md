@@ -104,7 +104,7 @@ Median **ns/query** for 262,144 signed 32-bit readings, 200,000 queries and nine
 
 Compare the first two columns to isolate the layout effect. The public index also packs valid blocks and uses one-byte log entries, so its entire gain cannot be attributed to layout alone. The benchmark measures elapsed time; it collects no hardware cache-miss counters. Build costs and query distribution matter when deciding whether this helps your application.
 
-[Current benchmark CSV](results/public-index.csv) · [Original layout experiment and algorithm walkthrough](docs/layout-experiment.md)
+[Current benchmark CSV](public-index.csv) · [Original layout experiment and algorithm walkthrough](layout-experiment.md)
 
 ## Verify a build
 
